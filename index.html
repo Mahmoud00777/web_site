@@ -3,7 +3,7 @@
 <head><meta charset="utf-8">
   
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>التوفيق الدائم</title>
+  <title>التوافق الدائم</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
@@ -339,9 +339,9 @@
     }
 
     .menu-thumb {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
+      width: 88px;
+      height: 88px;
+      border-radius: 12px;
       object-fit: cover;
       border: 5px solid #ededed;
       flex-shrink: 0;
@@ -364,8 +364,11 @@
       margin: 0;
       font-size: 16px;
       font-weight: 600;
-      white-space: nowrap;
       color: #37332f;
+    }
+
+    .menu-col.is-hidden {
+      display: none;
     }
 
     .menu-line .dots {
@@ -824,7 +827,7 @@
 
   <nav id="mainNav" class="navbar navbar-expand-lg">
     <div class="container">
-      <a class="navbar-brand" href="#hero">التوفيق الدائم</a>
+      <a class="navbar-brand" href="#hero">التوافق الدائم</a>
       <button class="navbar-toggler border-0 text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="فتح القائمة">
         <i class="bi bi-list fs-1 text-white"></i>
       </button>
@@ -917,7 +920,7 @@
        <div class="col-lg-6 about-copy">
             <h3>نحن شركة متخصصة في إنتاج وتوزيع المواد الغذائية.</h3>            
             <p class="lead">
-              في <strong>التوفيق الدائم</strong> نختص في إنتاج وتوزيع البسكويت، الويفر، والكيك المغلف،
+              في <strong>التوافق الدائم</strong> نختص في إنتاج وتوزيع البسكويت، الويفر، والكيك المغلف،
               مع الحرص على تقديم طعم مميز يناسب جميع الأذواق.
             </p>
 
@@ -975,79 +978,323 @@
         <h2>اطلع على <span>منتجاتنا</span></h2>
       </div>
       <div class="menu-filters">
-        <a class="active" href="#menu">الكل</a>
-        <a href="#menu">ويفر</a>
-        <a href="#menu">عصائر</a>
-        <a href="#menu">شكلاطة </a>
+        <a class="active" href="#menu" data-filter="all">الكل</a>
+        <a href="#menu" data-filter="juices">عصائر</a>
+        <a href="#menu" data-filter="energy">مشروبات طاقة</a>
+        <a href="#menu" data-filter="snacks">سناكس</a>
       </div>
-      <div class="row">
-        <div class="col-lg-6">
+      <div class="row" id="menuGrid">
+        <div class="col-lg-6 menu-col" data-category="juices">
           <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM.jpeg" alt="طبق مقبلات">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM.jpeg" alt="جوستو شراب بنكهات متعددة">
             <div class="menu-body">
               <div class="menu-line">
-                <h4>شوربة دافئة</h4>
+                <h4>جوستو — شراب بنكهات متعددة</h4>
                 <span class="dots"></span>
-                <span class="price">12 د.ت</span>
               </div>
-              <p>نص تجريبي لوصف الطبق والمكونات.</p>
-            </div>
-          </div>
-          <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM1.jpeg" alt="طبق رئيسي">
-            <div class="menu-body">
-              <div class="menu-line">
-                <h4>طبق مشوي</h4>
-                <span class="dots"></span>
-                <span class="price">18 د.ت</span>
-              </div>
-              <p>نص تجريبي: يمكنك وصف النكهة والتحضير هنا.</p>
-            </div>
-          </div>
-          <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM2.jpeg" alt="طبق مميز">
-            <div class="menu-body">
-              <div class="menu-line">
-                <h4>طبق اليوم</h4>
-                <span class="dots"></span>
-                <span class="price">22 د.ت</span>
-              </div>
-              <p>نص تجريبي لعرض مكوّنات الطبق أو حجم الحصة.</p>
+              <p>شراب جوستو بنكهات الأناناس والعنب ونكهات أخرى.</p>
             </div>
           </div>
         </div>
-        <div class="col-lg-6">
+        <div class="col-lg-6 menu-col" data-category="juices">
           <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM3.jpeg" alt="سلطة">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (1).jpeg" alt="دالاس نكهة المانجو">
             <div class="menu-body">
               <div class="menu-line">
-                <h4>سلطة موسمية</h4>
+                <h4>دالاس — نكهة المانجو</h4>
                 <span class="dots"></span>
-                <span class="price">14 د.ت</span>
               </div>
-              <p>نص تجريبي: اذكر الخضار والصلصة المفضلة لديك.</p>
+              <p>شراب دالاس بنكهة المانجو، عبوة 250 مل.</p>
             </div>
           </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
           <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM4.jpeg" alt="حلوى">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (2).jpeg" alt="جوستو شراب بنكهة المانجو">
             <div class="menu-body">
               <div class="menu-line">
-                <h4>حلوى منزلية</h4>
+                <h4>جوستو — شراب بنكهة المانجو</h4>
                 <span class="dots"></span>
-                <span class="price">9 د.ت</span>
               </div>
-              <p>نص تجريبي لوصف الحلوى والحجم.</p>
+              <p>شراب جوستو بنكهة المانجو.</p>
             </div>
           </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
           <div class="menu-item">
-            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM5.jpeg" alt="مشروب">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (3).jpeg" alt="أمواج عصير برتقال 1 لتر">
             <div class="menu-body">
               <div class="menu-line">
-                <h4>مشروب منعش</h4>
+                <h4>أمواج — عصير برتقال 1 لتر</h4>
                 <span class="dots"></span>
-                <span class="price">7 د.ت</span>
               </div>
-              <p>نص تجريبي: اذكر النكهة أو الإضافات.</p>
+              <p>عصير أمواج بنكهة البرتقال، عبوة 1 لتر.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.42 PM.jpeg" alt="أمواج عصير برتقال">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>أمواج — عصير برتقال</h4>
+                <span class="dots"></span>
+              </div>
+              <p>عصير أمواج بنكهة البرتقال.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.42 PM (1).jpeg" alt="دالاس نكهة التوت">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>دالاس — نكهة التوت</h4>
+                <span class="dots"></span>
+              </div>
+              <p>شراب دالاس بنكهة التوت، بدون سكر، عبوة 250 مل.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.43 PM.jpeg" alt="كوتش الأناناس">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>كوتش — كوتش الأناناس</h4>
+                <span class="dots"></span>
+              </div>
+              <p>شراب منكه بنكهة الأناناس.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM.jpeg" alt="نازك شراب بنكهة العنب">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>نازك — شراب بنكهة العنب</h4>
+                <span class="dots"></span>
+              </div>
+              <p>شراب نازك بنكهة العنب.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (1).jpeg" alt="أمواج تشكيلة عصائر">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>أمواج — تشكيلة عصائر</h4>
+                <span class="dots"></span>
+              </div>
+              <p>تشكيلة عصائر أمواج بنكهات متعددة.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (2).jpeg" alt="نازك تشكيلة شراب بنكهات">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>نازك — تشكيلة شراب بنكهات</h4>
+                <span class="dots"></span>
+              </div>
+              <p>تشكيلة نازك بنكهات البرتقال والفراولة والموز والمانجو والعنب والكمثرى.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (3).jpeg" alt="أمواج أفضل اختيار">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>أمواج — أفضل اختيار</h4>
+                <span class="dots"></span>
+              </div>
+              <p>نكهات الكمثرى والبرتقال والعنب والرمان والليمون والنعناع والمانجو.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM.jpeg" alt="جوستو شراب بنكهة العنب">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>جوستو — شراب بنكهة العنب</h4>
+                <span class="dots"></span>
+              </div>
+              <p>شراب جوستو بنكهة العنب.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (1).jpeg" alt="جوستو شراب بنكهة الأناناس">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>جوستو — شراب بنكهة الأناناس</h4>
+                <span class="dots"></span>
+                <span class="price">1.00 دينار</span>
+              </div>
+              <p>شراب جوستو بنكهة الأناناس.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (2).jpeg" alt="جوستو شراب بنكهة العنب">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>جوستو — شراب بنكهة العنب</h4>
+                <span class="dots"></span>
+              </div>
+              <p>شراب جوستو بنكهة العنب الطبيعية.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="energy">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (3).jpeg" alt="بروكس مشروب طاقة">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>بروكس — مشروب طاقة</h4>
+                <span class="dots"></span>
+              </div>
+              <p>مشروب طاقة بروكس بنكهات التوت والأوريجينال والمانجو والموهيتو.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM.jpeg" alt="تركش مشروب برتقال فوري">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>تركش — مشروب برتقال فوري</h4>
+                <span class="dots"></span>
+              </div>
+              <p>مشروب تركش الفوري بنكهة البرتقال.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (1).jpeg" alt="نازك تشكيلة شراب بنكهات">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>نازك — تشكيلة شراب بنكهات</h4>
+                <span class="dots"></span>
+              </div>
+              <p>تشكيلة نازك بنكهات الفواكه.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (2).jpeg" alt="دالاس تشكيلة عصائر">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>دالاس — تشكيلة عصائر</h4>
+                <span class="dots"></span>
+              </div>
+              <p>تشكيلة دالاس بنكهات التوت والفراولة والموز والكمثرى والبرتقال والمانجو والعنب.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (3).jpeg" alt="تركش نكهات متعددة">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>تركش — نكهات متعددة</h4>
+                <span class="dots"></span>
+                <span class="price">1.00 دينار</span>
+              </div>
+              <p>مشروب تركش الفوري بنكهات النعناع والليمون والفينتو والبرتقال والمانجو والعنب.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="energy">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (4).jpeg" alt="بروكس مشروب طاقة">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>بروكس — مشروب طاقة</h4>
+                <span class="dots"></span>
+              </div>
+              <p>مشروب طاقة بروكس بنكهات التوت والأوريجينال والمانجو والموهيتو.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="snacks">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM.jpeg" alt="رالي شيبس كاتشب">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>رالي شيبس — كاتشب</h4>
+                <span class="dots"></span>
+              </div>
+              <p>رقائق رالي بنكهة الكاتشب.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="snacks">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM (1).jpeg" alt="طمطم حلقات بيتزا">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>طمطم — حلقات بيتزا</h4>
+                <span class="dots"></span>
+              </div>
+              <p>حلقات طمطم بنكهة البيتزا.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="juices">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM (2).jpeg" alt="أمواج أطيب النكهات">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>أمواج — أطيب النكهات</h4>
+                <span class="dots"></span>
+              </div>
+              <p>تشكيلة عصائر أمواج بنكهات الفواكه.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="snacks">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM.jpeg" alt="رالي شيبس حار وحلو">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>رالي شيبس — حار وحلو</h4>
+                <span class="dots"></span>
+              </div>
+              <p>رقائق رالي بنكهة الحار والحلو.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="snacks">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM (1).jpeg" alt="رالي شيبس جبنة الشيدر">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>رالي شيبس — جبنة الشيدر</h4>
+                <span class="dots"></span>
+              </div>
+              <p>رقائق رالي بنكهة جبنة الشيدر.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 menu-col" data-category="snacks">
+          <div class="menu-item">
+            <img class="menu-thumb" src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM (2).jpeg" alt="رنان فشار بالجبنة">
+            <div class="menu-body">
+              <div class="menu-line">
+                <h4>رنان فشار — بالجبنة</h4>
+                <span class="dots"></span>
+              </div>
+              <p>فشار رنان بنكهة الجبنة.</p>
             </div>
           </div>
         </div>
@@ -1369,14 +1616,32 @@
         <h2>لمحات من <span>أعمالنا</span></h2>
       </div>
       <div class="row g-0 gallery-grid">
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM.jpeg" alt="صورة 1"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM1.jpeg" alt="صورة 2"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM2.jpeg" alt="صورة 3"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM3.jpeg" alt="صورة 4"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM4.jpeg" alt="صورة 5"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM5.jpeg" alt="صورة 6"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.16 AM6.jpeg" alt="صورة 7"></div></div>
-        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-03-13 at 3.34.15 AM.jpeg" alt="صورة 8"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM.jpeg" alt="جوستو شراب بنكهات متعددة"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (1).jpeg" alt="دالاس نكهة المانجو"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (2).jpeg" alt="جوستو شراب بنكهة المانجو"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.41 PM (3).jpeg" alt="أمواج عصير برتقال 1 لتر"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.42 PM.jpeg" alt="أمواج عصير برتقال"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.42 PM (1).jpeg" alt="دالاس نكهة التوت"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.43 PM.jpeg" alt="كوتش الأناناس"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM.jpeg" alt="نازك شراب بنكهة العنب"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (1).jpeg" alt="أمواج تشكيلة عصائر"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (2).jpeg" alt="نازك تشكيلة شراب بنكهات"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.44 PM (3).jpeg" alt="أمواج أفضل اختيار"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM.jpeg" alt="جوستو شراب بنكهة العنب"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (1).jpeg" alt="جوستو شراب بنكهة الأناناس"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (2).jpeg" alt="جوستو شراب بنكهة العنب"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.45 PM (3).jpeg" alt="بروكس مشروب طاقة"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM.jpeg" alt="تركش مشروب برتقال فوري"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (1).jpeg" alt="نازك تشكيلة شراب بنكهات"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (2).jpeg" alt="دالاس تشكيلة عصائر"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (3).jpeg" alt="تركش نكهات متعددة"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.46 PM (4).jpeg" alt="بروكس مشروب طاقة"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM.jpeg" alt="رالي شيبس كاتشب"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM (1).jpeg" alt="طمطم حلقات بيتزا"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.47 PM (2).jpeg" alt="أمواج أطيب النكهات"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM.jpeg" alt="رالي شيبس حار وحلو"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM (1).jpeg" alt="رالي شيبس جبنة الشيدر"></div></div>
+        <div class="col-6 col-md-3"><div class="gallery-tile"><img src="asset/img/WhatsApp Image 2026-12-14 at 9.29.48 PM (2).jpeg" alt="رنان فشار بالجبنة"></div></div>
       </div>
     </div>
   </section>
@@ -1469,7 +1734,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <div>جميع الحقوق محفوظة &copy; <strong>التوفيق الدائم</strong></div>
+      <div>جميع الحقوق محفوظة &copy; <strong>التوافق الدائم</strong></div>
       <div>تصميم مستلهم من مرجع بصري قمت بمشاركته.</div>
     </div>
   </footer>
@@ -1485,6 +1750,20 @@
     const navLinks = document.querySelectorAll(".navbar-nav .nav-link[href^='#']:not([href='#'])");
     const dropdownItems = document.querySelectorAll(".navbar .dropdown-item");
     const sections = [...document.querySelectorAll("section[id]")];
+    const menuFilters = document.querySelectorAll(".menu-filters a");
+    const menuCols = document.querySelectorAll(".menu-col");
+
+    menuFilters.forEach(filter => {
+      filter.addEventListener("click", event => {
+        event.preventDefault();
+        const category = filter.getAttribute("data-filter");
+        menuFilters.forEach(item => item.classList.toggle("active", item === filter));
+        menuCols.forEach(col => {
+          const match = category === "all" || col.getAttribute("data-category") === category;
+          col.classList.toggle("is-hidden", !match);
+        });
+      });
+    });
 
     function handleScroll() {
       const offset = window.scrollY;
